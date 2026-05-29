@@ -1,4 +1,4 @@
-package Cat1sectionB;
+//package Cat1sectionB;
 import java.util.Scanner;
 
 public class StudentApp {

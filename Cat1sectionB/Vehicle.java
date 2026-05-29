@@ -1,4 +1,4 @@
-package Cat1sectionB;
+//package Cat1sectionB;
 
 public class Vehicle {
     String brand;
